@@ -1,0 +1,58 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Group New Tabs",
+  "version": "1.0",
+  "description": "Automatically creates a new group for every new tab opened outside of a group.",
+  "permissions": [
+    "tabs",
+    "tabGroups",
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "commands": {
+    "new-tab-no-group": {
+      "suggested_key": {
+        "default": "Alt+1"
+      },
+      "description": "Create new tab outside group"
+    },
+    "new-tab-in-group": {
+      "suggested_key": {
+        "default": "Alt+2"
+      },
+      "description": "Create new tab in current group"
+    },
+    "close-current-group": {
+      "suggested_key": {
+        "default": "Alt+3"
+      },
+      "description": "Close current group"
+    },
+    "restore-last-group": {
+      "suggested_key": {
+        "default": "Alt+4"
+      },
+      "description": "Restore last closed group"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
